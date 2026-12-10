@@ -10,4 +10,23 @@ public class RoomToBooking
 
     public int RoomId{get; set;}
     public int BookingId{get; set;}
+    public int RoomNumber{get; set;}
+
+    public bool IsCheckedIn
+    {
+        get
+        {
+            return ActualCheckInDate != null && ActualCheckOutDate==null;
+
+        }
+    
+    }
+    public bool IsCheckedOut
+    {
+        get
+        {
+            return ActualCheckOutDate != null;
+        }
+    }
+
 }
