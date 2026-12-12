@@ -4,7 +4,7 @@ namespace HotelSystem.Data
     public class DatabaseConnection
     {
         private readonly string _connectionString=
-        "Server=comet-direct.usbx.me;Port=17815;Database=yh_dawuud_hotelsystem;User ID=yh_dawuud;Password=CjnYfi6v#TvMkP;";
+        "Server=comet-direct.usbx.me;Port=17815;Database=yh_dawuud_hotelsystem;User ID=yh_dawuud;CjnYfi6v#TvMkP;";
 
         public MySqlConnection GetConnection()
         {
