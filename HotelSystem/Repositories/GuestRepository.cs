@@ -64,8 +64,5 @@ public class GuestRepository : IGuestRepository
         command.ExecuteNonQuery();
 
         guest.Id= (int)command.LastInsertedId;
-
     }
-
-
 }
